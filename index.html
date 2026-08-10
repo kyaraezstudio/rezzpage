@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KYARAEZ — Stories • Business • Creativity. Personal stories, creative ideas, and small business.">
+  <title>KYARAEZ — Stories • Business • Creativity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">
+    <span data-i18n="announcement">Selamat datang di ruang cerita, ide, dan karya KYARAEZ.</span>
+  </div>
+
+  <header class="site-header" id="home">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand" aria-label="KYARAEZ home">
+        <span class="brand-mark">K</span>
+        <span>
+          <strong>KYARAEZ</strong>
+          <small>Stories • Business • Creativity</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" aria-label="Navigasi utama">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#stories" data-i18n="navStories">Stories</a>
+        <a href="#business" data-i18n="navBusiness">Business</a>
+        <a href="#achievements" data-i18n="navAchievements">Journey</a>
+        <a href="#shop" data-i18n="navShop">Shop</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="language-switch" role="group" aria-label="Language">
+          <button class="lang-btn active" data-lang="id">ID</button>
+          <span>/</span>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a class="nav-cart" href="#shop" aria-label="Keranjang">
+          <span class="icon">🛒</span><span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> KYARAEZ</p>
+          <h1 data-i18n="heroTitle">Ruang kecil untuk <em>cerita</em>, ide & karya yang berarti.</h1>
+          <p class="hero-text" data-i18n="heroText">Personal blog dan small business yang merayakan kreativitas, perjalanan, dan hal-hal sederhana yang dibuat dengan hati.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#stories" data-i18n="exploreStories">Explore Stories</a>
+            <a class="btn btn-ghost" href="#business" data-i18n="seeBusiness">See Business <span>↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>01</strong><span data-i18n="metaStories">Stories</span></div>
+            <div><strong>02</strong><span data-i18n="metaIdeas">Ideas</span></div>
+            <div><strong>03</strong><span data-i18n="metaWorks">Works</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="slider" data-slider="hero">
+            <div class="slide active">
+              <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1200&q=85" alt="Tanaman hijau segar">
+              <div class="slide-caption"><span>01</span><b>Fresh beginnings</b></div>
+            </div>
+            <div class="slide">
+              <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=85" alt="Tanaman hijau aesthetic">
+              <div class="slide-caption"><span>02</span><b>Slow & blooming</b></div>
+            </div>
+            <div class="slide">
+              <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=85" alt="Bunga warna-warni">
+              <div class="slide-caption"><span>03</span><b>Little joys</b></div>
+            </div>
+            <div class="slide">
+              <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=85" alt="Bunga dan dedaunan">
+              <div class="slide-caption"><span>04</span><b>Soft moments</b></div>
+            </div>
+            <div class="slide">
+              <img src="https://images.unsplash.com/photo-1512428813834-c702c7702f2f?auto=format&fit=crop&w=1200&q=85" alt="Tanaman indoor">
+              <div class="slide-caption"><span>05</span><b>Green living</b></div>
+            </div>
+            <div class="slider-controls">
+              <button class="prev" aria-label="Previous slide">←</button>
+              <div class="dots"></div>
+              <button class="next" aria-label="Next slide">→</button>
+            </div>
+          </div>
+          <div class="floating-note">
+            <span>✦</span>
+            <p data-i18n="note">made with intention<br><small>& a little green</small></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="KYARAEZ topics">
+      <div class="marquee-track">
+        <span>STORIES</span><i>✦</i><span>BUSINESS</span><i>✦</i><span>CREATIVITY</span><i>✦</i>
+        <span>STORIES</span><i>✦</i><span>BUSINESS</span><i>✦</i><span>CREATIVITY</span><i>✦</i>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">01 — ABOUT</p>
+          <h2 data-i18n="aboutTitle">Hi, I'm <em>Rezkya.</em><br>Welcome to my little corner.</h2>
+        </div>
+        <div class="about-copy">
+          <p data-i18n="bio">KYARAEZ adalah ruang personal untuk berbagi cerita, perjalanan, ide kreatif, dan karya yang sedang tumbuh. Di sini, personal stories bertemu dengan small business — tempat proses, eksperimen, dan mimpi kecil punya ruang untuk berkembang.</p>
+          <p class="signature">with love, <strong>Rezkya</strong> ♡</p>
+          <a class="text-link" href="#contact" data-i18n="sayHello">Say hello <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stories-section" id="stories">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 — STORIES</p>
+            <h2 data-i18n="storiesTitle">Stories worth <em>keeping.</em></h2>
+          </div>
+          <a class="text-link" href="#contact" data-i18n="viewAll">View all <span>↗</span></a>
+        </div>
+        <div class="story-grid">
+          <article class="story-card featured">
+            <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85" alt="Creative desk with plants">
+            <div class="story-overlay"><span>PERSONAL</span><h3 data-i18n="story1">Tentang proses menjadi versi terbaik diri sendiri.</h3><small>Read story →</small></div>
+          </article>
+          <article class="story-card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=85" alt="Laptop and creative work">
+            <div class="story-body"><span>CREATIVITY</span><h3 data-i18n="story2">Ide kecil yang akhirnya menjadi sesuatu.</h3><small>5 min read</small></div>
+          </article>
+          <article class="story-card">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=85" alt="Nature and calm">
+            <div class="story-body"><span>JOURNAL</span><h3 data-i18n="story3">Belajar menikmati perjalanan, bukan hanya tujuan.</h3><small>4 min read</small></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section business-section" id="business">
+      <div class="container">
+        <div class="business-intro">
+          <div>
+            <p class="eyebrow">03 — SMALL BUSINESS</p>
+            <h2 data-i18n="businessTitle">Small things, <em>made beautifully.</em></h2>
+          </div>
+          <p data-i18n="businessText">Area ini siap dikembangkan menjadi katalog produk, layanan, custom order, dan koleksi karya KYARAEZ.</p>
+        </div>
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-id="1" data-name="Kyaraez Journal" data-price="85000">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=85" alt="Journal"></div>
+            <div class="product-info"><span>STATIONERY</span><h3>Kyaraez Journal</h3><div><b>Rp85.000</b><button class="add-cart">+</button></div></div>
+          </article>
+          <article class="product-card" data-id="2" data-name="Green Notes" data-price="45000">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=85" alt="Notes"></div>
+            <div class="product-info"><span>CREATIVE GOODS</span><h3>Green Notes</h3><div><b>Rp45.000</b><button class="add-cart">+</button></div></div>
+          </article>
+          <article class="product-card" data-id="3" data-name="Botanical Print" data-price="65000">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=800&q=85" alt="Botanical print"></div>
+            <div class="product-info"><span>ART PRINT</span><h3>Botanical Print</h3><div><b>Rp65.000</b><button class="add-cart">+</button></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="achievements">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">04 — JOURNEY</p>
+            <h2 data-i18n="journeyTitle">10 moments that <em>shaped the journey.</em></h2>
+          </div>
+          <p class="muted" data-i18n="journeySub">Prestasi & pengalaman — satu ruang untuk terus diperbarui.</p>
+        </div>
+
+        <div class="journey-slider">
+          <button class="journey-prev" aria-label="Previous">←</button>
+          <div class="journey-window">
+            <div class="journey-track">
+              <article class="journey-card"><span>01</span><h3>Achievement</h3><p data-i18n="j1">Prestasi atau pencapaian utama yang ingin kamu tampilkan.</p></article>
+              <article class="journey-card"><span>02</span><h3>Competition</h3><p data-i18n="j2">Pengalaman mengikuti kompetisi dan proses belajar di dalamnya.</p></article>
+              <article class="journey-card"><span>03</span><h3>Project</h3><p data-i18n="j3">Project kreatif yang pernah dikerjakan dari ide sampai hasil.</p></article>
+              <article class="journey-card"><span>04</span><h3>Leadership</h3><p data-i18n="j4">Pengalaman organisasi, kepemimpinan, atau kolaborasi.</p></article>
+              <article class="journey-card"><span>05</span><h3>Milestone</h3><p data-i18n="j5">Satu milestone yang terasa kecil, tetapi sangat berarti.</p></article>
+              <article class="journey-card"><span>06</span><h3>Creative Work</h3><p data-i18n="j6">Karya desain, tulisan, konten, atau eksperimen kreatif.</p></article>
+              <article class="journey-card"><span>07</span><h3>Learning</h3><p data-i18n="j7">Skill baru yang dipelajari dan bagaimana skill itu berkembang.</p></article>
+              <article class="journey-card"><span>08</span><h3>Collaboration</h3><p data-i18n="j8">Kolaborasi yang membuka perspektif dan pengalaman baru.</p></article>
+              <article class="journey-card"><span>09</span><h3>Business</h3><p data-i18n="j9">Pengalaman membangun, mencoba, dan mengembangkan small business.</p></article>
+              <article class="journey-card"><span>10</span><h3>Next Chapter</h3><p data-i18n="j10">Mimpi dan langkah berikutnya yang sedang dipersiapkan.</p></article>
+            </div>
+          </div>
+          <button class="journey-next" aria-label="Next">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section values">
+      <div class="container values-grid">
+        <div><p class="eyebrow">05 — VALUES</p><h2 data-i18n="valuesTitle">Create slowly.<br><em>Grow intentionally.</em></h2></div>
+        <div class="value-list">
+          <div><span>01</span><div><h3>Authentic</h3><p data-i18n="v1">Jujur pada proses dan cerita yang dibagikan.</p></div></div>
+          <div><span>02</span><div><h3>Thoughtful</h3><p data-i18n="v2">Setiap detail dibuat dengan tujuan dan perhatian.</p></div></div>
+          <div><span>03</span><div><h3>Growing</h3><p data-i18n="v3">Terus belajar, mencoba, dan berkembang.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="container shop-banner">
+        <div>
+          <p class="eyebrow">06 — SHOP</p>
+          <h2 data-i18n="shopTitle">A little shop for <em>little joys.</em></h2>
+          <p data-i18n="shopText">Produk di atas masih berupa contoh template. Tinggal ganti nama, foto, harga, dan deskripsinya saat katalog asli siap.</p>
+          <a class="btn btn-primary" href="#business" data-i18n="shopNow">Browse collection</a>
+        </div>
+        <div class="shop-art"><span>✦</span><strong>K</strong><small>KYARAEZ<br>atelier</small></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">07 — CONTACT</p>
+          <h2 data-i18n="contactTitle">Let's make something <em>meaningful.</em></h2>
+          <p data-i18n="contactText">Untuk pertanyaan, kolaborasi, custom order, atau sekadar menyapa, hubungi KYARAEZ.</p>
+        </div>
+        <div class="contact-card">
+          <a href="https://wa.me/6285286707303?text=haloo%20kak%20%2C%20aku%20mau%20tanya%20lebih%20lanjut%20%3A%29%29%29" target="_blank" rel="noopener">WhatsApp <span>↗</span></a>
+          <a href="https://instagram.com/zky.a4" target="_blank" rel="noopener">Instagram @zky.a4 <span>↗</span></a>
+          <a href="mailto:hello@kyaraez.com">Email <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-panel" aria-hidden="true">
+    <div class="cart-head"><h3 data-i18n="cartTitle">Your cart</h3><button class="cart-close">×</button></div>
+    <div class="cart-items"></div>
+    <div class="cart-empty" data-i18n="cartEmpty">Keranjang masih kosong.</div>
+    <div class="cart-footer">
+      <div><span>Total</span><strong class="cart-total">Rp0</strong></div>
+      <a class="btn btn-primary checkout" href="https://wa.me/6285286707303?text=haloo%20kak%20%2C%20aku%20mau%20tanya%20lebih%20lanjut%20%3A%29%29%29" target="_blank" rel="noopener" data-i18n="checkout">Checkout via WhatsApp</a>
+    </div>
+  </aside>
+  <div class="cart-backdrop"></div>
+
+  <div class="floating-actions">
+    <button class="floating-btn cart-float" aria-label="Buka keranjang"><span>🛒</span><b class="cart-count">0</b></button>
+    <a class="floating-btn instagram-float" href="https://instagram.com/zky.a4" target="_blank" rel="noopener" aria-label="Instagram">@</a>
+    <a class="floating-btn whatsapp-float" href="https://wa.me/6285286707303?text=haloo%20kak%20%2C%20aku%20mau%20tanya%20lebih%20lanjut%20%3A%29%29%29" target="_blank" rel="noopener" aria-label="WhatsApp">☏</a>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="brand footer-brand"><span class="brand-mark">K</span><span><strong>KYARAEZ</strong><small>Stories • Business • Creativity</small></span></div>
+      <p data-i18n="footerText">Made with intention, curiosity, and a little green.</p>
+      <a href="#home" class="back-top">↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> KYARAEZ. All rights reserved.</span><span>Personal blog & small business.</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
